@@ -1,0 +1,19 @@
+{
+ "verze": "0.2.2",
+ "od": "0.2",
+ "soubor": "aktualizace/helivo-0.2.2.tar.gz",
+ "velikost": 136484,
+ "sha256": "7d87e2ddfe0b61c83753335d1bd81a5e86cfa31eb12a60995d083c6a818a6bd0",
+ "popis": [
+  "Nová startovací obrazovka s logem a točícím se kruhem",
+  "Rychlejší a plynulejší start bez probliknutí textu",
+  "Aktualizace systému přicházejí samy z internetu"
+ ],
+ "start": true,
+ "restart": true,
+ "smazat": [
+  "usr/share/plymouth/themes/helivo/draha.png",
+  "usr/share/plymouth/themes/helivo/napis.png",
+  "usr/share/plymouth/themes/helivo/pruh.png"
+ ]
+}
