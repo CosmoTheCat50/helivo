@@ -1,19 +1,22 @@
 {
- "verze": "0.2.2",
+ "verze": "0.2.3",
  "od": "0.2",
- "soubor": "aktualizace/helivo-0.2.2.tar.gz",
- "velikost": 136484,
- "sha256": "7d87e2ddfe0b61c83753335d1bd81a5e86cfa31eb12a60995d083c6a818a6bd0",
+ "soubor": "aktualizace/helivo-0.2.3.tar.gz",
+ "velikost": 184140,
+ "sha256": "c9a4e35ccc556b99fa50c0a6225a6d56ba2ca7e703025d80826c48c3a4c8f5a0",
  "popis": [
-  "Nová startovací obrazovka s logem a točícím se kruhem",
-  "Rychlejší a plynulejší start bez probliknutí textu",
-  "Aktualizace systému přicházejí samy z internetu"
+  "Při startu je logo jen jednou a hned ve správné velikosti",
+  "Nová obrazovka po přihlášení",
+  "Přehlednější Terminál s českou nápovědou a příkazem helivo",
+  "Recovery se přizpůsobí změně velikosti obrazovky"
  ],
  "start": true,
  "restart": true,
  "smazat": [
   "usr/share/plymouth/themes/helivo/draha.png",
   "usr/share/plymouth/themes/helivo/napis.png",
-  "usr/share/plymouth/themes/helivo/pruh.png"
+  "usr/share/plymouth/themes/helivo/pruh.png",
+  "etc/systemd/system/helivo-barvy.service",
+  "etc/systemd/system/multi-user.target.wants/helivo-barvy.service"
  ]
 }
