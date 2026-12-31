@@ -1,13 +1,13 @@
 {
- "verze": "0.2.4",
+ "verze": "0.2.5",
  "od": "0.2",
- "soubor": "aktualizace/helivo-0.2.4.tar.gz",
- "velikost": 678542,
- "sha256": "f437449dfced7b501e7626e542d1cd8970bac94dc825c550b1c870675859c3cc",
+ "soubor": "aktualizace/helivo-0.2.5.tar.gz",
+ "velikost": 799845,
+ "sha256": "56ee1b338d11f2ed663041cd5c9337598098d96215f5759436214d69ab95d38b",
  "popis": [
-  "Plynulejší kruh při startu",
-  "Obrazovka při pádu systému, která uloží podrobnosti a počítač restartuje",
-  "Příkaz bsod a oznámení po pádu"
+  "Mezi logem a plochou už není černá obrazovka",
+  "Rychlejší přihlášení",
+  "Nová animace na obrazovce při pádu systému"
  ],
  "start": true,
  "restart": true,
