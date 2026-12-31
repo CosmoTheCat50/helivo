@@ -15,7 +15,7 @@ V tomto repozitáři jsou **aktualizace**. Nainstalovaný systém si je odsud st
 
 ## Z čeho je Helivo postavené
 
-Základ tvoří balíčky Ubuntu 24.04 a prostředí KDE Plasma, každý program má vlastní licenci. Helivo není produkt společnosti Canonical ani KDE a není jimi podporováno.
+Základ tvoří balíčky Ubuntu 24.04 a prostředí KDE Plasma, každý program má vlastní licenci. Aktualizace obsahují programy `kexec` a `vmcore-dmesg` z balíčku [kexec-tools](https://launchpad.net/ubuntu/+source/kexec-tools/1:2.0.28-0ubuntu3) (GPL 2, zdrojový kód je na odkazu). Helivo není produkt společnosti Canonical ani KDE a není jimi podporováno.
 
 Snímek nahoře používá fotografii *Halifax Sunset*, Vlad Drobinin, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/).
 

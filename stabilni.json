@@ -1,14 +1,13 @@
 {
- "verze": "0.2.3",
+ "verze": "0.2.4",
  "od": "0.2",
- "soubor": "aktualizace/helivo-0.2.3.tar.gz",
- "velikost": 184140,
- "sha256": "c9a4e35ccc556b99fa50c0a6225a6d56ba2ca7e703025d80826c48c3a4c8f5a0",
+ "soubor": "aktualizace/helivo-0.2.4.tar.gz",
+ "velikost": 678542,
+ "sha256": "f437449dfced7b501e7626e542d1cd8970bac94dc825c550b1c870675859c3cc",
  "popis": [
-  "Při startu je logo jen jednou a hned ve správné velikosti",
-  "Nová obrazovka po přihlášení",
-  "Přehlednější Terminál s českou nápovědou a příkazem helivo",
-  "Recovery se přizpůsobí změně velikosti obrazovky"
+  "Plynulejší kruh při startu",
+  "Obrazovka při pádu systému, která uloží podrobnosti a počítač restartuje",
+  "Příkaz bsod a oznámení po pádu"
  ],
  "start": true,
  "restart": true,
